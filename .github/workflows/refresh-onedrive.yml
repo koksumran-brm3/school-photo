@@ -1,0 +1,15 @@
+name: Keep OneDrive Alive
+on:
+  schedule:
+    - cron: '0 0 1 */2 *'
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh OneDrive token
+        run: |
+          curl -s -o /dev/null -w "%{http_code}" \
+            -H "x-cron-secret: ${{ secrets.CRON_SECRET }}" \
+            "https://nextjs-z6frfrljbq-uc.a.run.app/api/cron/refresh-onedrive"

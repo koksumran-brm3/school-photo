@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Admins: anyone can read; only super_admin can write
+    match /admins/{uid} {
+      allow read: if true;
+      allow write: if request.auth != null
+        && request.auth.uid != uid
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.role == 'super_admin';
+    }
+    // Pending admins: any authenticated user can manage own request
+    match /pending_admins/{uid} {
+      allow read: if true;
+      allow create: if request.auth != null && request.auth.uid == uid;
+      allow update: if request.auth != null && request.auth.uid == uid;
+      allow delete: if request.auth != null;
+    }
+    // Photos: public read/write
+    match /photos/{photoId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    // Folders: public read/write
+    match /folders/{folderId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    // Tokens: no direct access
+    match /tokens/{token} {
+      allow read, write: if false;
+    }
+  }
+}

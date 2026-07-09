@@ -1,0 +1,79 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1919ms
+ ✓ Compiled /api/debug-env in 252ms (100 modules)
+ GET /api/debug-env 200 in 347ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1387ms (528 modules)
+ GET /api/debug-env 404 in 1521ms
+ ✓ Compiled /api/onedrive/auth in 93ms (295 modules)
+ GET /api/onedrive/auth 200 in 173ms
+ GET /api/debug-env 200 in 9ms
+ ✓ Compiled /api/onedrive/status in 102ms (299 modules)
+ GET /api/onedrive/status 200 in 2377ms
+ ✓ Compiled in 433ms (532 modules)
+ ○ Compiling /admin/settings ...
+ ✓ Compiled /admin/settings in 812ms (820 modules)
+ GET /admin/settings 200 in 1102ms
+ ✓ Compiled /api/admins in 133ms (571 modules)
+ GET /api/onedrive/status 200 in 604ms
+ GET /api/admins 200 in 1712ms
+ GET /api/onedrive/status 200 in 1136ms
+ GET /api/admins 200 in 309ms
+ GET /api/onedrive/auth 200 in 8ms
+ ✓ Compiled /api/onedrive/callback in 138ms (575 modules)
+ GET /api/onedrive/callback?code=M.C556_BAY.2.U.MsaArtifacts.DkjAvPTZ6T0DuvhRGDg9GWek*nuHUqEnsoJi2RFSqy7Af9bYeLgZeKmXeYjOdUTiuIAsa8jzgvhedRzRoaXxMnilq7aVGUCVZJ9CtzVYhe4PvrnYW1Uxgr4CAoMGc8yDUDZ6RcR9zulcWzQxvh**K4JW8F93DpiN*zhcs7EHWyfqoFnoXKGr2lkJgrC1Zgv3LDj2hoK*EzyvHQixUXT8zYF7qertw1cW9jaTaga8wzzh32J41vrcCEcgvJsDuHCzAKC2inX4d5fHeSK608!lP!zbLfUvtVTQTqa2M41QdYXDnt2CwAM2MMeV*63wj!HeGuJKF13HCwi7EJroFm051ZSXLQkl6EWxH0m1km4N8W0jHf7aPVa4UnD5ovHgPO2DA4SZdYsWvXnTiapXGHdS5q3NgtPFTL2TyOtwLRc!jnREvmqT24ifHqgoEq6lS9z8v9yaVVXY!FJmJS3rlnWHx8HJVTc3FoYMIFXEcnNMp4RZmeBZtTt7g4ZSD4RoO*xgKJHvXp28lXciiInsC*0n0nOn6ep!25SmbYiPgtVro5PxyIFGFFsm!TjFh63vVvzJvDXX8BTeYipeB0RZyfIjyfuN4QJnht0Rn9zrF387mSKK 307 in 1815ms
+ GET /admin/settings?onedrive=connected 200 in 40ms
+ GET /api/admins 200 in 291ms
+ GET /api/admins 200 in 1095ms
+ GET /api/onedrive/status 200 in 1396ms
+ GET /api/onedrive/status 200 in 326ms
+ ✓ Compiled /admin/upload in 196ms (837 modules)
+ GET /admin/upload 200 in 259ms
+ ✓ Compiled /api/tags in 123ms (584 modules)
+ ✓ Compiled (586 modules)
+ GET /api/tags 200 in 522ms
+ GET /api/folders 200 in 1616ms
+ GET /api/tags 200 in 1095ms
+ GET /api/folders 200 in 307ms
+ ✓ Compiled /api/photos in 95ms (580 modules)
+ POST /api/photos 201 in 11080ms
+ ✓ Compiled /admin in 369ms (811 modules)
+ GET /admin 200 in 620ms
+ ✓ Compiled /api/photos in 120ms (582 modules)
+ ✓ Compiled (588 modules)
+ GET /api/folders 200 in 558ms
+ GET /api/tags 200 in 1645ms
+ GET /api/photos 200 in 1655ms
+ GET /api/folders 200 in 1097ms
+ GET /api/tags 200 in 314ms
+ GET /api/photos 200 in 1362ms
+ ✓ Compiled /api/photos/[id] in 123ms (590 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.3s (1077 modules)
+ DELETE /api/photos/xZy857PSdCJlwszoYN1f 500 in 3675ms
+ DELETE /api/photos/xZy857PSdCJlwszoYN1f 500 in 339ms
+ GET /admin 200 in 204ms
+ GET /api/folders 200 in 315ms
+ GET /api/tags 200 in 1384ms
+ GET /api/photos 200 in 1387ms
+ GET /api/folders 200 in 1077ms
+ GET /api/tags 200 in 328ms
+ GET /api/photos 200 in 1385ms
+ GET /admin 200 in 53ms
+ GET /api/folders 200 in 288ms
+ GET /api/tags 200 in 1367ms
+ GET /api/photos 200 in 1377ms
+ GET /api/folders 200 in 1090ms
+ GET /api/tags 200 in 309ms
+ GET /api/photos 200 in 1344ms
+ ✓ Compiled /api/onedrive/status in 173ms (632 modules)
+ GET /api/onedrive/status 200 in 616ms
+ GET /admin/upload 200 in 68ms
+ GET /api/tags 200 in 287ms
+ GET /api/folders 200 in 1389ms
+ GET /api/tags 200 in 1109ms
+ GET /api/folders 200 in 401ms

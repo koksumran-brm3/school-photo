@@ -1,0 +1,939 @@
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at _firestore._traceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:438:27)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at WriteBatch.commit (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:436:43)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:350:31
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.set (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:342:43)
+    at saveTokens (webpack-internal:///(rsc)/./src/lib/onedrive.ts:22:90)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/callback/route.ts:47:68)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57228
+    at async eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46851)
+    at async eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58760)
+    at async doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:818:17)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (E:\Opencode\projects\school-photo\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\start-server.js:141:13)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at _firestore._traceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:438:27)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at WriteBatch.commit (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:436:43)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:350:31
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.set (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:342:43)
+    at saveTokens (webpack-internal:///(rsc)/./src/lib/onedrive.ts:22:90)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/callback/route.ts:47:68)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57228
+    at async eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46851)
+    at async eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58760)
+    at async doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:818:17)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (E:\Opencode\projects\school-photo\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\start-server.js:141:13)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at _firestore._traceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:438:27)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at WriteBatch.commit (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\write-batch.js:436:43)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:350:31
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.set (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:342:43)
+    at saveTokens (webpack-internal:///(rsc)/./src/lib/onedrive.ts:22:90)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/callback/route.ts:47:68)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57228
+    at async eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46851)
+    at async eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58760)
+    at async doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:42)
+    at async cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:818:17)
+    at async E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (E:\Opencode\projects\school-photo\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\start-server.js:141:13)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at CollectionReference._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at CollectionReference._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at CollectionReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/admins/route.ts:11:95)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1040:27
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Firestore.getAll (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\index.js:1031:32)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:182:36
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at DocumentReference.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\document-reference.js:181:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/onedrive/status/route.ts:12:106)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/folders/route.ts:11:112)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/tags/route.ts:12:109)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/photos/route.ts:44:47)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/folders/route.ts:11:112)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/photos/route.ts:44:47)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
+ ⨯ Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at async GoogleAuth._GoogleAuth_determineClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (E:\Opencode\projects\school-photo\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GrpcClient._getCredentials (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:145:24)
+    at async GrpcClient.createStub (E:\Opencode\projects\school-photo\node_modules\google-gax\build\src\grpc.js:318:23)
+Caused by: Error
+    at QueryUtil._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query-util.js:44:23)
+    at Query._getResponse (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:784:32)
+    at Query._get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:777:35)
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:745:43
+    at E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:110:30
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at EnabledTraceUtil.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\telemetry\enabled-trace-util.js:102:28)
+    at Query.get (E:\Opencode\projects\school-photo\node_modules\@google-cloud\firestore\build\src\reference\query.js:744:43)
+    at GET (webpack-internal:///(rsc)/./src/app/api/tags/route.ts:12:109)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:57234
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NoopTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\NoopTracer.js:54:31)
+    at ProxyTracer.startActiveSpan (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\trace\ProxyTracer.js:27:24)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:103
+    at NoopContextManager.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\context\NoopContextManager.js:14:19)
+    at ContextAPI.with (E:\Opencode\projects\school-photo\node_modules\@opentelemetry\api\build\src\api\context.js:51:46)
+    at NextTracerImpl.trace (E:\Opencode\projects\school-photo\node_modules\next\dist\server\lib\trace\tracer.js:122:28)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:48896
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:40958)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47472
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at Object.wrap (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:38293)
+    at E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:47434
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:65:14)
+    at eT.execute (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:46881)
+    at eT.handle (E:\Opencode\projects\school-photo\node_modules\next\dist\compiled\next-server\app-route.runtime.dev.js:6:58771)
+    at doRender (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1366:60)
+    at cacheEntry.responseCache.get.routeKind (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1588:34)
+    at ResponseCache.get (E:\Opencode\projects\school-photo\node_modules\next\dist\server\response-cache\index.js:49:26)
+    at DevServer.renderToResponseWithComponentsImpl (E:\Opencode\projects\school-photo\node_modules\next\dist\server\base-server.js:1496:53)
